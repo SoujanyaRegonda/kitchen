@@ -1,0 +1,58 @@
+<?xml version="1.0" encoding="utf-8"?>
+<odoo noupdate="1">
+    <record id="sskk_item_01" model="sskk.menu.item">
+        <field name="code">ITEM_01</field>
+        <field name="icon">🍛</field>
+        <field name="name">Chintapandu Pulihora</field>
+        <field name="description">Tangy tamarind rice tempered with peanuts and curry leaves</field>
+        <field name="column">column_1</field>
+        <field name="price">110</field>
+        <field name="min_qty">2</field>
+        <field name="sequence">10</field>
+    </record>
+    <record id="sskk_item_02" model="sskk.menu.item">
+        <field name="code">ITEM_02</field>
+        <field name="icon">🍱</field>
+        <field name="name">Special Traditional Full Meals</field>
+        <field name="description">Rice, dal, curries, pickle, curd and a sweet</field>
+        <field name="column">column_1</field>
+        <field name="price">220</field>
+        <field name="min_qty">1</field>
+        <field name="sequence">20</field>
+    </record>
+    <record id="sskk_item_03" model="sskk.menu.item">
+        <field name="code">ITEM_03</field>
+        <field name="icon">🍮</field>
+        <field name="name">Bobbatlu (Pack of 2 pcs)</field>
+        <field name="description">Sweet stuffed flatbread made with jaggery and chana dal</field>
+        <field name="column">column_2</field>
+        <field name="price">80</field>
+        <field name="min_qty">2</field>
+        <field name="sequence">30</field>
+    </record>
+
+    <record id="param_sskk_name" model="ir.config_parameter">
+        <field name="key">sskk.kitchen_name</field>
+        <field name="value">Sri Sri Kameshwari Kitchen</field>
+    </record>
+    <record id="param_sskk_tagline" model="ir.config_parameter">
+        <field name="key">sskk.tagline</field>
+        <field name="value">Authentic Traditional Home-Style Delicacies Crafted with Devotion</field>
+    </record>
+    <record id="param_sskk_address" model="ir.config_parameter">
+        <field name="key">sskk.address</field>
+        <field name="value">12 Temple Street, Your City - 500001</field>
+    </record>
+    <record id="param_sskk_phone" model="ir.config_parameter">
+        <field name="key">sskk.phone</field>
+        <field name="value">+91 90000 00000</field>
+    </record>
+    <record id="param_sskk_upi" model="ir.config_parameter">
+        <field name="key">sskk.upi_id</field>
+        <field name="value">demo@upi</field>
+    </record>
+    <record id="param_sskk_demo" model="ir.config_parameter">
+        <field name="key">sskk.demo_mode</field>
+        <field name="value">1</field>
+    </record>
+</odoo>

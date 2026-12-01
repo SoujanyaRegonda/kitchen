@@ -1,0 +1,9 @@
+__pycache__/
+*.py[cod]
+*.pyo
+*.egg-info/
+.idea/
+.vscode/
+*.swp
+.DS_Store
+*.log

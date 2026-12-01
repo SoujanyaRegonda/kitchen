@@ -1,0 +1,123 @@
+<section style="font-family:Arial,Helvetica,sans-serif;color:#2d2d2d;max-width:1000px;margin:0 auto;padding:10px 20px;line-height:1.6">
+
+  <div style="text-align:center;padding:30px 10px 10px">
+    <h1 style="font-size:36px;margin:0;color:#7a1a0e">Online Food Ordering with UPI QR Payment &amp; Live Tracking</h1>
+    <p style="font-size:19px;color:#555;margin:12px 0 0">
+      Give your kitchen, tiffin service or home-food business its own ordering website inside Odoo.
+      Customers pick dishes, pay by scanning a UPI QR code and follow their order live.
+      You manage everything from the Odoo backend.
+    </p>
+  </div>
+
+  <div style="text-align:center;margin:20px 0">
+    <img src="screenshot_01_storefront.png" alt="Ordering website home page" style="max-width:100%;border:1px solid #ddd;border-radius:8px"/>
+  </div>
+
+  <h2 style="color:#7a1a0e;border-bottom:3px solid #ffc857;padding-bottom:6px">Why this app?</h2>
+  <p>Food businesses in India usually take orders over WhatsApp and phone calls, then chase payments and answer
+     "where is my order?" all day. This app puts the whole journey on one clean web page, and keeps every order
+     organised in Odoo:</p>
+  <ul>
+    <li><b>No more manual order taking</b> &ndash; customers enter their own name, phone and address.</li>
+    <li><b>No more calculating bills by hand</b> &ndash; GST and delivery charge are added automatically.</li>
+    <li><b>No more "did you receive my payment?"</b> &ndash; a UPI QR code for the exact amount is generated for each order.</li>
+    <li><b>No more "where is my order?" calls</b> &ndash; customers track the status live on the same page.</li>
+  </ul>
+
+  <h2 style="color:#7a1a0e;border-bottom:3px solid #ffc857;padding-bottom:6px">How your customer orders</h2>
+  <table style="width:100%;border-collapse:collapse;text-align:center;margin:10px 0">
+    <tr>
+      <td style="padding:8px"><div style="font-size:30px">🍛</div><b>1. Menu</b><br/><span style="font-size:13px;color:#666">Search dishes, tap + to add</span></td>
+      <td style="padding:8px"><div style="font-size:30px">🛒</div><b>2. Cart</b><br/><span style="font-size:13px;color:#666">Live bill with GST &amp; delivery</span></td>
+      <td style="padding:8px"><div style="font-size:30px">📝</div><b>3. Details</b><br/><span style="font-size:13px;color:#666">Name, 10-digit phone, address</span></td>
+      <td style="padding:8px"><div style="font-size:30px">✅</div><b>4. Review</b><br/><span style="font-size:13px;color:#666">Confirm the order summary</span></td>
+      <td style="padding:8px"><div style="font-size:30px">📲</div><b>5. Pay</b><br/><span style="font-size:13px;color:#666">Scan the UPI QR code</span></td>
+      <td style="padding:8px"><div style="font-size:30px">🚚</div><b>6. Track</b><br/><span style="font-size:13px;color:#666">Live status, then feedback</span></td>
+    </tr>
+  </table>
+
+  <div style="text-align:center;margin:20px 0">
+    <img src="screenshot_02_menu_and_bill.png" alt="Menu with live receipt" style="max-width:100%;border:1px solid #ddd;border-radius:8px"/>
+  </div>
+
+  <h2 style="color:#7a1a0e;border-bottom:3px solid #ffc857;padding-bottom:6px">Key features</h2>
+
+  <h3 style="color:#c2410c">For your customers (website)</h3>
+  <ul>
+    <li>Single-page, mobile-friendly ordering experience with a step-by-step progress bar</li>
+    <li>Two-column menu with search and a <i>"Selected only"</i> filter</li>
+    <li><b>Minimum order quantity</b> per dish &ndash; the first tap on + starts at the minimum (e.g. pack of 2)</li>
+    <li>Live receipt: subtotal, <b>GST</b>, delivery charge and total update as items are added</li>
+    <li>Photo or emoji icon for every dish</li>
+    <li><b>UPI QR code</b> for the exact order amount, plus an "Open in UPI app" button for phones</li>
+    <li><b>Live order tracking</b>: Placed &rarr; Preparing &rarr; Out for Delivery &rarr; Delivered</li>
+    <li>1&ndash;5 star <b>rating and comments</b> once the order is delivered</li>
+    <li>Light / dark mode toggle</li>
+    <li>Phone number (10 digits), name and address validation</li>
+    <li>Each order has a private access token, so customers can only see their own order</li>
+  </ul>
+
+  <h3 style="color:#c2410c">For your kitchen team (Odoo backend)</h3>
+  <ul>
+    <li><b>Menu Items</b>: add dishes with price, minimum quantity, column, photo, emoji and description; show or hide a dish with one toggle; drag to re-order</li>
+    <li><b>Orders</b>: one list of all orders with customer, total, payment status, delivery status and rating</li>
+    <li>One-click status buttons: <i>Confirm Payment &rarr; Start Preparing &rarr; Out for Delivery &rarr; Mark Delivered</i></li>
+    <li>Customer feedback (rating and comments) stored on each order</li>
+    <li>Automatic order numbers such as <code>SSKK-2026-0001</code> and item codes such as <code>ITEM_01</code></li>
+    <li>A simple <b>Settings</b> page: kitchen name, tagline, address, phone, GST %, delivery charge, UPI ID</li>
+    <li>Two access levels: <b>Kitchen Staff</b> and <b>Kitchen Manager</b></li>
+    <li>Staff can sign in from the website by clicking the round logo</li>
+  </ul>
+
+  <div style="text-align:center;margin:20px 0">
+    <img src="screenshot_03_menu_search_receipt.png" alt="Menu cards and receipt" style="max-width:100%;border:1px solid #ddd;border-radius:8px"/>
+  </div>
+
+  <h2 style="color:#7a1a0e;border-bottom:3px solid #ffc857;padding-bottom:6px">Backend screens</h2>
+  <p><b>Menu Items</b> &ndash; maintain your menu:</p>
+  <div style="text-align:center;margin:10px 0">
+    <img src="screenshot_04_backend_menu_items.png" alt="Menu items list" style="max-width:100%;border:1px solid #ddd;border-radius:8px"/>
+  </div>
+  <div style="text-align:center;margin:10px 0">
+    <img src="screenshot_05_backend_item_form.png" alt="Menu item form" style="max-width:100%;border:1px solid #ddd;border-radius:8px"/>
+  </div>
+  <p><b>Orders</b> &ndash; process orders with one click per step:</p>
+  <div style="text-align:center;margin:10px 0">
+    <img src="screenshot_06_backend_order_form.png" alt="Order form with status bar" style="max-width:100%;border:1px solid #ddd;border-radius:8px"/>
+  </div>
+
+  <h2 style="color:#7a1a0e;border-bottom:3px solid #ffc857;padding-bottom:6px">Quick start (5 minutes)</h2>
+  <ol>
+    <li>Install the app. A new <b>Order Online</b> link is added to your website menu and the page is available at <code>/sskk-kitchen</code>.</li>
+    <li>Go to <b>SSK Kitchen &rarr; Settings</b> and enter your kitchen name, address, phone, GST %, delivery charge and <b>UPI ID</b>.</li>
+    <li>Go to <b>SSK Kitchen &rarr; Menu Items</b> and add your dishes.</li>
+    <li>Open the website and place a test order.</li>
+    <li>Open <b>SSK Kitchen &rarr; Orders</b> and move the order through the delivery steps.</li>
+  </ol>
+
+  <h2 style="color:#7a1a0e;border-bottom:3px solid #ffc857;padding-bottom:6px">Payment confirmation options</h2>
+  <p>Choose in <b>Settings</b> how an order becomes "Placed":</p>
+  <ul>
+    <li><b>Customer confirms</b> (default): the order is placed when the customer taps <i>"I have completed the payment"</i>. Fast and simple for small kitchens.</li>
+    <li><b>Staff confirms</b>: turn the option off, and only your team can press <i>Confirm Payment</i> after checking the UPI app. Recommended if you want to verify each payment.</li>
+  </ul>
+  <p style="background:#fff8e6;border-left:4px solid #ffc857;padding:10px 14px">
+    <b>Note:</b> the app generates the UPI QR code and a payment link, but it does not receive automatic payment notifications from banks.
+    Payment is confirmed by the customer or by your staff as described above.
+  </p>
+
+  <h2 style="color:#7a1a0e;border-bottom:3px solid #ffc857;padding-bottom:6px">Technical information</h2>
+  <ul>
+    <li><b>Odoo version:</b> 18.0 (Community and Enterprise)</li>
+    <li><b>Depends on:</b> <code>website</code> only</li>
+    <li><b>Currency / payments:</b> prices are shown in Indian Rupees (₹) and payments use the UPI standard</li>
+    <li><b>Privacy:</b> the payment QR code is generated on your own server. No external QR or tracking service is used.</li>
+    <li><b>JSON endpoints:</b> <code>/sskk/api/menu</code> (menu) and <code>/sskk/api/order/&lt;order id&gt;?token=&hellip;</code> (order, token required)</li>
+    <li><b>Demo data:</b> installing with demo data adds three sample dishes and a demo mode that auto-advances order status for previews</li>
+    <li><b>License:</b> LGPL-3</li>
+  </ul>
+
+  <h2 style="color:#7a1a0e;border-bottom:3px solid #ffc857;padding-bottom:6px">Support</h2>
+  <p>Questions, bug reports or feature requests? Please open an issue on the GitHub repository of this module or contact the author, <b>Soujanya Regonda</b>.</p>
+
+</section>

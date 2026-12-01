@@ -1,0 +1,23 @@
+<?xml version="1.0" encoding="utf-8"?>
+<odoo>
+    <record id="module_category_sskk_kitchen" model="ir.module.category">
+        <field name="name">Kitchen Ordering</field>
+        <field name="description">Manage the online food ordering menu and customer orders.</field>
+        <field name="sequence">40</field>
+    </record>
+
+    <record id="group_sskk_user" model="res.groups">
+        <field name="name">Kitchen Staff</field>
+        <field name="category_id" ref="module_category_sskk_kitchen"/>
+        <field name="implied_ids" eval="[(4, ref('base.group_user'))]"/>
+        <field name="comment">Can view the menu and process customer orders (confirm payment, prepare, deliver).</field>
+    </record>
+
+    <record id="group_sskk_manager" model="res.groups">
+        <field name="name">Kitchen Manager</field>
+        <field name="category_id" ref="module_category_sskk_kitchen"/>
+        <field name="implied_ids" eval="[(4, ref('group_sskk_user'))]"/>
+        <field name="users" eval="[(4, ref('base.user_root')), (4, ref('base.user_admin'))]"/>
+        <field name="comment">Can manage the menu items, delete orders and change the kitchen settings.</field>
+    </record>
+</odoo>

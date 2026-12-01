@@ -1,0 +1,67 @@
+<?xml version="1.0" encoding="utf-8"?>
+<odoo>
+    <record id="res_config_settings_view_form_sskk" model="ir.ui.view">
+        <field name="name">res.config.settings.view.form.inherit.sskk</field>
+        <field name="model">res.config.settings</field>
+        <field name="priority" eval="95"/>
+        <field name="inherit_id" ref="base.res_config_settings_view_form"/>
+        <field name="arch" type="xml">
+            <xpath expr="//form" position="inside">
+                <app data-string="SSK Kitchen" string="SSK Kitchen" name="sskk_kitchen"
+                     groups="sskk_kitchen.group_sskk_manager">
+                    <block title="Kitchen Details" name="sskk_details_block">
+                        <setting string="Kitchen Name" help="Shown in the page header. Defaults to your company name.">
+                            <field name="sskk_kitchen_name"/>
+                        </setting>
+                        <setting string="Tagline" help="Shown under the kitchen name on the ordering page.">
+                            <field name="sskk_tagline"/>
+                        </setting>
+                        <setting string="Address" help="Shown in the page header.">
+                            <field name="sskk_address"/>
+                        </setting>
+                        <setting string="Phone" help="Shown in the page header and footer.">
+                            <field name="sskk_phone"/>
+                        </setting>
+                    </block>
+                    <block title="Pricing" name="sskk_pricing_block">
+                        <setting string="GST Rate (%)" help="Added to the item subtotal on every order.">
+                            <field name="sskk_gst_rate"/>
+                        </setting>
+                        <setting string="Delivery Charge (₹)" help="Flat charge added to every order.">
+                            <field name="sskk_delivery_charge"/>
+                        </setting>
+                    </block>
+                    <block title="UPI Payment" name="sskk_payment_block">
+                        <setting string="UPI ID" help="Customers pay to this UPI ID by scanning the QR code. Required to accept orders.">
+                            <field name="sskk_upi_id" placeholder="mykitchen@okbank"/>
+                        </setting>
+                        <setting string="Payee Name" help="Name shown in the customer's UPI app.">
+                            <field name="sskk_payee_name"/>
+                        </setting>
+                        <setting string="Customer Confirms Payment"
+                                 help="Place the order when the customer taps 'I have completed the payment'. Turn off so only staff can confirm payment.">
+                            <field name="sskk_self_confirm_payment"/>
+                        </setting>
+                    </block>
+                    <block title="Demo" name="sskk_demo_block">
+                        <setting string="Demo Mode" help="Auto-advances paid orders so you can preview live tracking. Keep off in production.">
+                            <field name="sskk_demo_mode"/>
+                            <div class="mt8" invisible="not sskk_demo_mode">
+                                <label for="sskk_demo_step_seconds" class="o_light_label"/>
+                                <field name="sskk_demo_step_seconds"/>
+                            </div>
+                        </setting>
+                    </block>
+                </app>
+            </xpath>
+        </field>
+    </record>
+
+    <record id="sskk_action_settings" model="ir.actions.act_window">
+        <field name="name">Settings</field>
+        <field name="res_model">res.config.settings</field>
+        <field name="view_mode">form</field>
+        <field name="target">inline</field>
+        <field name="context">{'module': 'sskk_kitchen', 'bin_size': False}</field>
+    </record>
+</odoo>

@@ -1,0 +1,1122 @@
+# Translation of Odoo Server.
+# This file contains the translation of the following modules:
+# 	* sskk_kitchen
+#
+msgid ""
+msgstr ""
+"Project-Id-Version: Odoo Server 18.0\n"
+"Report-Msgid-Bugs-To: \n"
+"POT-Creation-Date: 2026-12-01 07:37+0000\n"
+"PO-Revision-Date: 2026-12-01 07:37+0000\n"
+"Last-Translator: \n"
+"Language-Team: \n"
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain; charset=UTF-8\n"
+"Content-Transfer-Encoding: \n"
+"Plural-Forms: \n"
+
+#. module: sskk_kitchen
+#: model_terms:ir.ui.view,arch_db:sskk_kitchen.sskk_page
+msgid ""
+"* Use + / - buttons to adjust order qty. Clicking + starts at Minimum Order "
+"Quantity."
+msgstr ""
+
+#. module: sskk_kitchen
+#: model:ir.model.fields.selection,name:sskk_kitchen.selection__sskk_order__rating__1
+msgid "1 - Poor"
+msgstr ""
+
+#. module: sskk_kitchen
+#: model_terms:ir.ui.view,arch_db:sskk_kitchen.sskk_page
+msgid "1 star"
+msgstr ""
+
+#. module: sskk_kitchen
+#: model:ir.model.fields.selection,name:sskk_kitchen.selection__sskk_order__rating__2
+msgid "2 - Fair"
+msgstr ""
+
+#. module: sskk_kitchen
+#: model_terms:ir.ui.view,arch_db:sskk_kitchen.sskk_page
+msgid "2 stars"
+msgstr ""
+
+#. module: sskk_kitchen
+#: model:ir.model.fields.selection,name:sskk_kitchen.selection__sskk_order__rating__3
+msgid "3 - Good"
+msgstr ""
+
+#. module: sskk_kitchen
+#: model_terms:ir.ui.view,arch_db:sskk_kitchen.sskk_page
+msgid "3 stars"
+msgstr ""
+
+#. module: sskk_kitchen
+#: model:ir.model.fields.selection,name:sskk_kitchen.selection__sskk_order__rating__4
+msgid "4 - Very Good"
+msgstr ""
+
+#. module: sskk_kitchen
+#: model_terms:ir.ui.view,arch_db:sskk_kitchen.sskk_page
+msgid "4 stars"
+msgstr ""
+
+#. module: sskk_kitchen
+#: model:ir.model.fields.selection,name:sskk_kitchen.selection__sskk_order__rating__5
+msgid "5 - Excellent"
+msgstr ""
+
+#. module: sskk_kitchen
+#: model_terms:ir.ui.view,arch_db:sskk_kitchen.sskk_page
+msgid "5 stars"
+msgstr ""
+
+#. module: sskk_kitchen
+#: model_terms:ir.ui.view,arch_db:sskk_kitchen.sskk_page
+msgid "<b>Rate Food &amp; Service:</b>"
+msgstr ""
+
+#. module: sskk_kitchen
+#: model_terms:ir.ui.view,arch_db:sskk_kitchen.sskk_page
+msgid ""
+"<span class=\"is-on\" data-p=\"1\"><i>1</i>Menu</span>\n"
+"                    <span data-p=\"2\"><i>2</i>Cart</span>\n"
+"                    <span data-p=\"3\"><i>3</i>Details</span>\n"
+"                    <span data-p=\"4\"><i>4</i>Review</span>\n"
+"                    <span data-p=\"5\"><i>5</i>Pay</span>\n"
+"                    <span data-p=\"6\"><i>6</i>Track</span>"
+msgstr ""
+
+#. module: sskk_kitchen
+#: model_terms:ir.ui.view,arch_db:sskk_kitchen.sskk_page
+msgid "<span class=\"sskk-eyebrow\">✦ Traditional Home-Style Kitchen</span>"
+msgstr ""
+
+#. module: sskk_kitchen
+#: model_terms:ir.ui.view,arch_db:sskk_kitchen.sskk_page
+msgid "<span class=\"sskk-lock\">🔒</span>"
+msgstr ""
+
+#. module: sskk_kitchen
+#: model_terms:ir.ui.view,arch_db:sskk_kitchen.sskk_page
+msgid "<span class=\"sskk-num\">1</span>Select Menu Items"
+msgstr ""
+
+#. module: sskk_kitchen
+#: model_terms:ir.ui.view,arch_db:sskk_kitchen.sskk_page
+msgid "<span class=\"sskk-num\">2</span>Selected Items &amp; Bill Breakdown"
+msgstr ""
+
+#. module: sskk_kitchen
+#: model_terms:ir.ui.view,arch_db:sskk_kitchen.sskk_page
+msgid "<span class=\"sskk-num\">3</span>Customer Details"
+msgstr ""
+
+#. module: sskk_kitchen
+#: model_terms:ir.ui.view,arch_db:sskk_kitchen.sskk_page
+msgid "<span class=\"sskk-num\">4</span>Final Order Summary"
+msgstr ""
+
+#. module: sskk_kitchen
+#: model_terms:ir.ui.view,arch_db:sskk_kitchen.sskk_page
+msgid "<span class=\"sskk-num\">5-6</span>Payment &amp; Order Tracking"
+msgstr ""
+
+#. module: sskk_kitchen
+#: model_terms:ir.ui.view,arch_db:sskk_kitchen.sskk_page
+msgid "<span class=\"sskk-num\">7</span>Delivered &amp; Feedback"
+msgstr ""
+
+#. module: sskk_kitchen
+#: model_terms:ir.ui.view,arch_db:sskk_kitchen.sskk_page
+msgid ""
+"<span class=\"sskk-orbit o1\" data-depth=\"44\">🍮</span><span class=\"sskk-orbit o2\" data-depth=\"-36\">🍱</span>\n"
+"                            <span class=\"sskk-orbit o3\" data-depth=\"32\">🌶️</span><span class=\"sskk-orbit o4\" data-depth=\"-48\">🥥</span>"
+msgstr ""
+
+#. module: sskk_kitchen
+#: model_terms:ir.ui.view,arch_db:sskk_kitchen.sskk_page
+msgid "<span class=\"sskk-qty\">0</span>"
+msgstr ""
+
+#. module: sskk_kitchen
+#: model_terms:ir.ui.view,arch_db:sskk_kitchen.sskk_page
+msgid "<span class=\"sskk-sico\">🎁</span>Delivered"
+msgstr ""
+
+#. module: sskk_kitchen
+#: model_terms:ir.ui.view,arch_db:sskk_kitchen.sskk_page
+msgid "<span class=\"sskk-sico\">👩‍🍳</span>Preparing"
+msgstr ""
+
+#. module: sskk_kitchen
+#: model_terms:ir.ui.view,arch_db:sskk_kitchen.sskk_page
+msgid "<span class=\"sskk-sico\">📝</span>Placed"
+msgstr ""
+
+#. module: sskk_kitchen
+#: model_terms:ir.ui.view,arch_db:sskk_kitchen.sskk_page
+msgid "<span class=\"sskk-sico\">🛵</span>Out for Delivery"
+msgstr ""
+
+#. module: sskk_kitchen
+#: model_terms:ir.ui.view,arch_db:sskk_kitchen.sskk_page
+msgid "<span id=\"sskk-rider\" class=\"sskk-rider\">🛵</span>"
+msgstr ""
+
+#. module: sskk_kitchen
+#: model_terms:ir.ui.view,arch_db:sskk_kitchen.sskk_page
+msgid "<span id=\"sskk-star-label\">(5/5) - Excellent</span>"
+msgstr ""
+
+#. module: sskk_kitchen
+#: model_terms:ir.ui.view,arch_db:sskk_kitchen.sskk_page
+msgid "<span id=\"sskk-tax-label\">Tax (5% GST):</span><b id=\"sskk-tax\">₹0.00</b>"
+msgstr ""
+
+#. module: sskk_kitchen
+#: model_terms:ir.ui.view,arch_db:sskk_kitchen.sskk_page
+msgid "<span>Delivery:</span><b id=\"sskk-delivery\">₹0.00</b>"
+msgstr ""
+
+#. module: sskk_kitchen
+#: model_terms:ir.ui.view,arch_db:sskk_kitchen.sskk_page
+msgid "<span>Delivery</span>"
+msgstr ""
+
+#. module: sskk_kitchen
+#: model_terms:ir.ui.view,arch_db:sskk_kitchen.sskk_page
+msgid "<span>Dishes</span>"
+msgstr ""
+
+#. module: sskk_kitchen
+#: model_terms:ir.ui.view,arch_db:sskk_kitchen.sskk_page
+msgid "<span>GST</span>"
+msgstr ""
+
+#. module: sskk_kitchen
+#: model_terms:ir.ui.view,arch_db:sskk_kitchen.sskk_page
+msgid "<span>Subtotal:</span><b id=\"sskk-subtotal\">₹0.00</b>"
+msgstr ""
+
+#. module: sskk_kitchen
+#: model_terms:ir.ui.view,arch_db:sskk_kitchen.sskk_page
+msgid "<span>Total:</span><b id=\"sskk-total\">₹0.00</b>"
+msgstr ""
+
+#. module: sskk_kitchen
+#: model_terms:ir.ui.view,arch_db:sskk_kitchen.sskk_page
+msgid "<span>🔍</span>"
+msgstr ""
+
+#. module: sskk_kitchen
+#: model_terms:ir.ui.view,arch_db:sskk_kitchen.sskk_page
+msgid ""
+"<span>🛒 <b id=\"sskk-fab-count\">0</b> items · <b id=\"sskk-fab-"
+"total\">₹0</b></span>"
+msgstr ""
+
+#. module: sskk_kitchen
+#: model:ir.model.fields,field_description:sskk_kitchen.field_sskk_order__access_token
+msgid "Access Token"
+msgstr ""
+
+#. module: sskk_kitchen
+#: model:ir.model.fields,field_description:sskk_kitchen.field_sskk_menu_item__active
+msgid "Active"
+msgstr ""
+
+#. module: sskk_kitchen
+#: model_terms:ir.actions.act_window,help:sskk_kitchen.sskk_menu_item_action
+msgid "Add your first dish"
+msgstr ""
+
+#. module: sskk_kitchen
+#: model_terms:ir.ui.view,arch_db:sskk_kitchen.res_config_settings_view_form_sskk
+msgid "Added to the item subtotal on every order."
+msgstr ""
+
+#. module: sskk_kitchen
+#: model_terms:ir.ui.view,arch_db:sskk_kitchen.res_config_settings_view_form_sskk
+msgid "Address"
+msgstr ""
+
+#. module: sskk_kitchen
+#: model_terms:ir.ui.view,arch_db:sskk_kitchen.sskk_page
+msgid "Already signed in as"
+msgstr ""
+
+#. module: sskk_kitchen
+#: model_terms:ir.ui.view,arch_db:sskk_kitchen.sskk_menu_item_view_form
+msgid "Archived"
+msgstr ""
+
+#. module: sskk_kitchen
+#: model_terms:ir.ui.view,arch_db:sskk_kitchen.sskk_page
+msgid ""
+"Authentic delicacies crafted with devotion. Pick your dishes, scan, pay and "
+"track your order live."
+msgstr ""
+
+#. module: sskk_kitchen
+#: model_terms:ir.ui.view,arch_db:sskk_kitchen.sskk_page
+msgid "Authentic homely taste!"
+msgstr ""
+
+#. module: sskk_kitchen
+#: model_terms:ir.ui.view,arch_db:sskk_kitchen.res_config_settings_view_form_sskk
+msgid ""
+"Auto-advances paid orders so you can preview live tracking. Keep off in "
+"production."
+msgstr ""
+
+#. module: sskk_kitchen
+#: model:ir.model.fields,help:sskk_kitchen.field_res_config_settings__sskk_demo_mode
+msgid ""
+"Automatically moves paid orders through Preparing, Out for Delivery and "
+"Delivered, so you can try the tracking screen without kitchen staff. Keep "
+"disabled in production."
+msgstr ""
+
+#. module: sskk_kitchen
+#: model:ir.model.fields.selection,name:sskk_kitchen.selection__sskk_order__order_status__awaiting
+msgid "Awaiting Payment"
+msgstr ""
+
+#. module: sskk_kitchen
+#: model:res.groups,comment:sskk_kitchen.group_sskk_manager
+msgid ""
+"Can manage the menu items, delete orders and change the kitchen settings."
+msgstr ""
+
+#. module: sskk_kitchen
+#: model:res.groups,comment:sskk_kitchen.group_sskk_user
+msgid ""
+"Can view the menu and process customer orders (confirm payment, prepare, "
+"deliver)."
+msgstr ""
+
+#. module: sskk_kitchen
+#: model:ir.model.fields,help:sskk_kitchen.field_sskk_menu_item__min_qty
+msgid "Clicking + on the website starts at this quantity."
+msgstr ""
+
+#. module: sskk_kitchen
+#: model_terms:ir.ui.view,arch_db:sskk_kitchen.sskk_page
+msgid "Close"
+msgstr ""
+
+#. module: sskk_kitchen
+#: model:ir.model.fields.selection,name:sskk_kitchen.selection__sskk_menu_item__column__column_1
+msgid "Column 1"
+msgstr ""
+
+#. module: sskk_kitchen
+#: model:ir.model.fields.selection,name:sskk_kitchen.selection__sskk_menu_item__column__column_2
+msgid "Column 2"
+msgstr ""
+
+#. module: sskk_kitchen
+#: model_terms:ir.ui.view,arch_db:sskk_kitchen.sskk_page
+msgid "Comments:"
+msgstr ""
+
+#. module: sskk_kitchen
+#: model:ir.model,name:sskk_kitchen.model_res_config_settings
+msgid "Config Settings"
+msgstr ""
+
+#. module: sskk_kitchen
+#: model_terms:ir.ui.view,arch_db:sskk_kitchen.sskk_order_view_form
+msgid "Confirm Payment"
+msgstr ""
+
+#. module: sskk_kitchen
+#: model:ir.model.fields,field_description:sskk_kitchen.field_res_config_settings__sskk_phone
+msgid "Contact Phone"
+msgstr ""
+
+#. module: sskk_kitchen
+#: model:ir.model.fields,field_description:sskk_kitchen.field_sskk_menu_item__create_uid
+#: model:ir.model.fields,field_description:sskk_kitchen.field_sskk_order__create_uid
+#: model:ir.model.fields,field_description:sskk_kitchen.field_sskk_order_line__create_uid
+msgid "Created by"
+msgstr ""
+
+#. module: sskk_kitchen
+#: model:ir.model.fields,field_description:sskk_kitchen.field_sskk_menu_item__create_date
+#: model:ir.model.fields,field_description:sskk_kitchen.field_sskk_order__create_date
+#: model:ir.model.fields,field_description:sskk_kitchen.field_sskk_order_line__create_date
+msgid "Created on"
+msgstr ""
+
+#. module: sskk_kitchen
+#: model_terms:ir.ui.view,arch_db:sskk_kitchen.sskk_order_view_form
+msgid "Customer"
+msgstr ""
+
+#. module: sskk_kitchen
+#: model:ir.model.fields,field_description:sskk_kitchen.field_res_config_settings__sskk_self_confirm_payment
+#: model_terms:ir.ui.view,arch_db:sskk_kitchen.res_config_settings_view_form_sskk
+msgid "Customer Confirms Payment"
+msgstr ""
+
+#. module: sskk_kitchen
+#: model:ir.model.fields,field_description:sskk_kitchen.field_sskk_order__customer_name
+msgid "Customer Name"
+msgstr ""
+
+#. module: sskk_kitchen
+#: model_terms:ir.ui.view,arch_db:sskk_kitchen.res_config_settings_view_form_sskk
+msgid ""
+"Customers pay to this UPI ID by scanning the QR code. Required to accept "
+"orders."
+msgstr ""
+
+#. module: sskk_kitchen
+#: model_terms:ir.ui.view,arch_db:sskk_kitchen.sskk_page
+msgid "Decrease quantity"
+msgstr ""
+
+#. module: sskk_kitchen
+#: model:ir.model.fields.selection,name:sskk_kitchen.selection__sskk_order__order_status__delivered
+msgid "Delivered"
+msgstr ""
+
+#. module: sskk_kitchen
+#: model:ir.model.fields,field_description:sskk_kitchen.field_sskk_order__customer_address
+#: model_terms:ir.ui.view,arch_db:sskk_kitchen.sskk_page
+msgid "Delivery Address"
+msgstr ""
+
+#. module: sskk_kitchen
+#: model:ir.model.fields,field_description:sskk_kitchen.field_sskk_order__delivery_charge
+msgid "Delivery Charge"
+msgstr ""
+
+#. module: sskk_kitchen
+#: model:ir.model.fields,field_description:sskk_kitchen.field_res_config_settings__sskk_delivery_charge
+#: model_terms:ir.ui.view,arch_db:sskk_kitchen.res_config_settings_view_form_sskk
+msgid "Delivery Charge (₹)"
+msgstr ""
+
+#. module: sskk_kitchen
+#: model_terms:ir.ui.view,arch_db:sskk_kitchen.res_config_settings_view_form_sskk
+msgid "Demo"
+msgstr ""
+
+#. module: sskk_kitchen
+#: model:ir.model.fields,field_description:sskk_kitchen.field_res_config_settings__sskk_demo_mode
+#: model_terms:ir.ui.view,arch_db:sskk_kitchen.res_config_settings_view_form_sskk
+msgid "Demo Mode"
+msgstr ""
+
+#. module: sskk_kitchen
+#: model:ir.model.fields,field_description:sskk_kitchen.field_res_config_settings__sskk_demo_step_seconds
+msgid "Demo Step (seconds)"
+msgstr ""
+
+#. module: sskk_kitchen
+#: model_terms:ir.ui.view,arch_db:sskk_kitchen.sskk_menu_item_view_form
+msgid "Description (optional)"
+msgstr ""
+
+#. module: sskk_kitchen
+#: model:ir.model.fields,field_description:sskk_kitchen.field_sskk_menu_item__display_name
+#: model:ir.model.fields,field_description:sskk_kitchen.field_sskk_order__display_name
+#: model:ir.model.fields,field_description:sskk_kitchen.field_sskk_order_line__display_name
+msgid "Display Name"
+msgstr ""
+
+#. module: sskk_kitchen
+#: model_terms:ir.ui.view,arch_db:sskk_kitchen.sskk_page
+msgid "Email / Username"
+msgstr ""
+
+#. module: sskk_kitchen
+#: model:ir.model.fields,field_description:sskk_kitchen.field_sskk_menu_item__icon
+msgid "Emoji Icon"
+msgstr ""
+
+#. module: sskk_kitchen
+#: model_terms:ir.ui.view,arch_db:sskk_kitchen.sskk_page
+msgid "Enter a valid 10-digit phone number"
+msgstr ""
+
+#. module: sskk_kitchen
+#: model:ir.model.fields.selection,name:sskk_kitchen.selection__sskk_order__payment_status__failed
+msgid "Failed"
+msgstr ""
+
+#. module: sskk_kitchen
+#: model_terms:ir.ui.view,arch_db:sskk_kitchen.sskk_order_view_form
+msgid "Feedback"
+msgstr ""
+
+#. module: sskk_kitchen
+#: model:ir.model.fields,field_description:sskk_kitchen.field_sskk_order__comments
+msgid "Feedback Comments"
+msgstr ""
+
+#. module: sskk_kitchen
+#: model:ir.model.fields,field_description:sskk_kitchen.field_sskk_order__feedback_date
+msgid "Feedback Date"
+msgstr ""
+
+#. module: sskk_kitchen
+#: model_terms:ir.ui.view,arch_db:sskk_kitchen.sskk_page
+msgid "Flat 202, Main Street, City"
+msgstr ""
+
+#. module: sskk_kitchen
+#: model_terms:ir.ui.view,arch_db:sskk_kitchen.res_config_settings_view_form_sskk
+msgid "Flat charge added to every order."
+msgstr ""
+
+#. module: sskk_kitchen
+#: model:ir.model.fields,help:sskk_kitchen.field_res_config_settings__sskk_delivery_charge
+msgid "Flat delivery charge added to every order."
+msgstr ""
+
+#. module: sskk_kitchen
+#: model_terms:ir.ui.view,arch_db:sskk_kitchen.sskk_page
+msgid "Full Name"
+msgstr ""
+
+#. module: sskk_kitchen
+#: model:ir.model.fields,field_description:sskk_kitchen.field_res_config_settings__sskk_gst_rate
+#: model_terms:ir.ui.view,arch_db:sskk_kitchen.res_config_settings_view_form_sskk
+msgid "GST Rate (%)"
+msgstr ""
+
+#. module: sskk_kitchen
+#: model:ir.model.fields,help:sskk_kitchen.field_sskk_menu_item__code
+msgid "Generated automatically, e.g. ITEM_04"
+msgstr ""
+
+#. module: sskk_kitchen
+#: model:ir.model.fields,field_description:sskk_kitchen.field_sskk_menu_item__has_image
+msgid "Has Image"
+msgstr ""
+
+#. module: sskk_kitchen
+#: model:ir.model.fields,field_description:sskk_kitchen.field_sskk_menu_item__id
+#: model:ir.model.fields,field_description:sskk_kitchen.field_sskk_order__id
+#: model:ir.model.fields,field_description:sskk_kitchen.field_sskk_order_line__id
+msgid "ID"
+msgstr ""
+
+#. module: sskk_kitchen
+#: model:ir.model.fields,help:sskk_kitchen.field_res_config_settings__sskk_self_confirm_payment
+msgid ""
+"If enabled, the order is placed as soon as the customer taps \"I have "
+"completed the payment\". Disable it to let only kitchen staff confirm "
+"payment from the Orders screen."
+msgstr ""
+
+#. module: sskk_kitchen
+#: model_terms:ir.ui.view,arch_db:sskk_kitchen.sskk_page
+msgid "Increase quantity"
+msgstr ""
+
+#. module: sskk_kitchen
+#: model:ir.model.fields,field_description:sskk_kitchen.field_sskk_order_line__item_id
+msgid "Item"
+msgstr ""
+
+#. module: sskk_kitchen
+#: model:ir.model.fields,field_description:sskk_kitchen.field_sskk_menu_item__code
+#: model:ir.model.fields,field_description:sskk_kitchen.field_sskk_order_line__item_code
+msgid "Item Code"
+msgstr ""
+
+#. module: sskk_kitchen
+#: model:ir.model.fields,field_description:sskk_kitchen.field_sskk_menu_item__name
+#: model:ir.model.fields,field_description:sskk_kitchen.field_sskk_order_line__name
+msgid "Item Name"
+msgstr ""
+
+#. module: sskk_kitchen
+#: model_terms:ir.ui.view,arch_db:sskk_kitchen.sskk_page
+msgid "Item Total"
+msgstr ""
+
+#. module: sskk_kitchen
+#: model:ir.model.fields,field_description:sskk_kitchen.field_sskk_order__line_ids
+#: model_terms:ir.ui.view,arch_db:sskk_kitchen.sskk_order_view_form
+msgid "Items"
+msgstr ""
+
+#. module: sskk_kitchen
+#: model_terms:ir.actions.act_window,help:sskk_kitchen.sskk_menu_item_action
+msgid "Items you add here appear on the website ordering page automatically."
+msgstr ""
+
+#. module: sskk_kitchen
+#: model:ir.model.fields,field_description:sskk_kitchen.field_res_config_settings__sskk_address
+msgid "Kitchen Address"
+msgstr ""
+
+#. module: sskk_kitchen
+#: model_terms:ir.ui.view,arch_db:sskk_kitchen.res_config_settings_view_form_sskk
+msgid "Kitchen Details"
+msgstr ""
+
+#. module: sskk_kitchen
+#: model:res.groups,name:sskk_kitchen.group_sskk_manager
+msgid "Kitchen Manager"
+msgstr ""
+
+#. module: sskk_kitchen
+#: model:ir.model.fields,field_description:sskk_kitchen.field_res_config_settings__sskk_kitchen_name
+#: model_terms:ir.ui.view,arch_db:sskk_kitchen.res_config_settings_view_form_sskk
+msgid "Kitchen Name"
+msgstr ""
+
+#. module: sskk_kitchen
+#: model:ir.module.category,name:sskk_kitchen.module_category_sskk_kitchen
+msgid "Kitchen Ordering"
+msgstr ""
+
+#. module: sskk_kitchen
+#: model:res.groups,name:sskk_kitchen.group_sskk_user
+msgid "Kitchen Staff"
+msgstr ""
+
+#. module: sskk_kitchen
+#: model:ir.model.fields,field_description:sskk_kitchen.field_sskk_menu_item__write_uid
+#: model:ir.model.fields,field_description:sskk_kitchen.field_sskk_order__write_uid
+#: model:ir.model.fields,field_description:sskk_kitchen.field_sskk_order_line__write_uid
+msgid "Last Updated by"
+msgstr ""
+
+#. module: sskk_kitchen
+#: model:ir.model.fields,field_description:sskk_kitchen.field_sskk_menu_item__write_date
+#: model:ir.model.fields,field_description:sskk_kitchen.field_sskk_order__write_date
+#: model:ir.model.fields,field_description:sskk_kitchen.field_sskk_order_line__write_date
+msgid "Last Updated on"
+msgstr ""
+
+#. module: sskk_kitchen
+#: model_terms:ir.ui.view,arch_db:sskk_kitchen.sskk_page
+msgid "Login ➔"
+msgstr ""
+
+#. module: sskk_kitchen
+#: model:ir.module.category,description:sskk_kitchen.module_category_sskk_kitchen
+msgid "Manage the online food ordering menu and customer orders."
+msgstr ""
+
+#. module: sskk_kitchen
+#: model_terms:ir.ui.view,arch_db:sskk_kitchen.sskk_order_view_form
+msgid "Mark Delivered"
+msgstr ""
+
+#. module: sskk_kitchen
+#: model:ir.model.fields,field_description:sskk_kitchen.field_sskk_menu_item__column
+msgid "Menu Column"
+msgstr ""
+
+#. module: sskk_kitchen
+#: model_terms:ir.ui.view,arch_db:sskk_kitchen.sskk_menu_item_view_form
+msgid "Menu Details (required)"
+msgstr ""
+
+#. module: sskk_kitchen
+#: model:ir.actions.act_window,name:sskk_kitchen.sskk_menu_item_action
+#: model:ir.ui.menu,name:sskk_kitchen.sskk_menu_items
+msgid "Menu Items"
+msgstr ""
+
+#. module: sskk_kitchen
+#: model_terms:ir.ui.view,arch_db:sskk_kitchen.sskk_page
+msgid "Min Qty:"
+msgstr ""
+
+#. module: sskk_kitchen
+#: model:ir.model.fields,field_description:sskk_kitchen.field_sskk_menu_item__min_qty
+msgid "Minimum Qty"
+msgstr ""
+
+#. module: sskk_kitchen
+#: model:ir.model.fields,help:sskk_kitchen.field_res_config_settings__sskk_payee_name
+msgid "Name shown in the customer's UPI app while paying."
+msgstr ""
+
+#. module: sskk_kitchen
+#: model_terms:ir.ui.view,arch_db:sskk_kitchen.res_config_settings_view_form_sskk
+msgid "Name shown in the customer's UPI app."
+msgstr ""
+
+#. module: sskk_kitchen
+#: model_terms:ir.ui.view,arch_db:sskk_kitchen.sskk_page
+msgid "Next ➔"
+msgstr ""
+
+#. module: sskk_kitchen
+#: model_terms:ir.ui.view,arch_db:sskk_kitchen.sskk_page
+msgid "No dishes match your search."
+msgstr ""
+
+#. module: sskk_kitchen
+#: model_terms:ir.actions.act_window,help:sskk_kitchen.sskk_order_action
+msgid "No orders yet"
+msgstr ""
+
+#. module: sskk_kitchen
+#: model_terms:ir.ui.view,arch_db:sskk_kitchen.sskk_page
+msgid "Open backend"
+msgstr ""
+
+#. module: sskk_kitchen
+#: model_terms:ir.ui.view,arch_db:sskk_kitchen.sskk_page
+msgid "Open in UPI app"
+msgstr ""
+
+#. module: sskk_kitchen
+#: model:ir.model.fields,field_description:sskk_kitchen.field_sskk_order_line__order_id
+msgid "Order"
+msgstr ""
+
+#. module: sskk_kitchen
+#: model:ir.model.fields,field_description:sskk_kitchen.field_sskk_order__name
+msgid "Order ID"
+msgstr ""
+
+#. module: sskk_kitchen
+#: model_terms:ir.ui.view,arch_db:sskk_kitchen.sskk_page
+msgid "Order ID: <b id=\"sskk-order-id\"/> ·"
+msgstr ""
+
+#. module: sskk_kitchen
+#: model_terms:ir.ui.view,arch_db:sskk_kitchen.sskk_page
+msgid "Order Now ↓"
+msgstr ""
+
+#. module: sskk_kitchen
+#: model:website.menu,name:sskk_kitchen.website_menu_sskk
+msgid "Order Online"
+msgstr ""
+
+#. module: sskk_kitchen
+#: model:ir.model.fields,field_description:sskk_kitchen.field_sskk_order__order_status
+msgid "Order Status"
+msgstr ""
+
+#. module: sskk_kitchen
+#: model_terms:ir.ui.view,arch_db:sskk_kitchen.sskk_page
+msgid "Order progress"
+msgstr ""
+
+#. module: sskk_kitchen
+#: model:ir.actions.act_window,name:sskk_kitchen.sskk_order_action
+#: model:ir.ui.menu,name:sskk_kitchen.sskk_menu_orders
+msgid "Orders"
+msgstr ""
+
+#. module: sskk_kitchen
+#: model_terms:ir.actions.act_window,help:sskk_kitchen.sskk_order_action
+msgid ""
+"Orders placed on your website ordering page appear here. Open an order to "
+"confirm payment and update its delivery status."
+msgstr ""
+
+#. module: sskk_kitchen
+#: model:ir.model.fields.selection,name:sskk_kitchen.selection__sskk_order__order_status__out_for_delivery
+#: model_terms:ir.ui.view,arch_db:sskk_kitchen.sskk_order_view_form
+msgid "Out for Delivery"
+msgstr ""
+
+#. module: sskk_kitchen
+#: model:ir.model.fields,field_description:sskk_kitchen.field_sskk_order__paid_date
+msgid "Paid Date"
+msgstr ""
+
+#. module: sskk_kitchen
+#: model_terms:ir.ui.view,arch_db:sskk_kitchen.sskk_page
+msgid "Password"
+msgstr ""
+
+#. module: sskk_kitchen
+#: model:ir.model.fields,field_description:sskk_kitchen.field_res_config_settings__sskk_payee_name
+#: model_terms:ir.ui.view,arch_db:sskk_kitchen.res_config_settings_view_form_sskk
+msgid "Payee Name"
+msgstr ""
+
+#. module: sskk_kitchen
+#: model_terms:ir.ui.view,arch_db:sskk_kitchen.sskk_order_view_form
+msgid "Payment"
+msgstr ""
+
+#. module: sskk_kitchen
+#: model:ir.model.fields,field_description:sskk_kitchen.field_sskk_order__payment_status
+msgid "Payment Status"
+msgstr ""
+
+#. module: sskk_kitchen
+#: model:ir.model.fields.selection,name:sskk_kitchen.selection__sskk_order__payment_status__pending
+msgid "Pending"
+msgstr ""
+
+#. module: sskk_kitchen
+#: model_terms:ir.ui.view,arch_db:sskk_kitchen.res_config_settings_view_form_sskk
+msgid "Phone"
+msgstr ""
+
+#. module: sskk_kitchen
+#: model:ir.model.fields,field_description:sskk_kitchen.field_sskk_order__customer_phone
+msgid "Phone (10 digits)"
+msgstr ""
+
+#. module: sskk_kitchen
+#: model_terms:ir.ui.view,arch_db:sskk_kitchen.sskk_page
+msgid "Phone Number (10 digits)"
+msgstr ""
+
+#. module: sskk_kitchen
+#: model:ir.model.fields,field_description:sskk_kitchen.field_sskk_menu_item__image
+msgid "Photo"
+msgstr ""
+
+#. module: sskk_kitchen
+#: model:ir.model.fields,field_description:sskk_kitchen.field_sskk_menu_item__image_512
+msgid "Photo (512px)"
+msgstr ""
+
+#. module: sskk_kitchen
+#: model_terms:ir.ui.view,arch_db:sskk_kitchen.sskk_page
+msgid "Place Order &amp; Pay ➔"
+msgstr ""
+
+#. module: sskk_kitchen
+#: model_terms:ir.ui.view,arch_db:sskk_kitchen.res_config_settings_view_form_sskk
+msgid ""
+"Place the order when the customer taps 'I have completed the payment'. Turn "
+"off so only staff can confirm payment."
+msgstr ""
+
+#. module: sskk_kitchen
+#: model:ir.model.fields.selection,name:sskk_kitchen.selection__sskk_order__order_status__placed
+msgid "Placed"
+msgstr ""
+
+#. module: sskk_kitchen
+#: model:ir.model.fields.selection,name:sskk_kitchen.selection__sskk_order__order_status__preparing
+msgid "Preparing"
+msgstr ""
+
+#. module: sskk_kitchen
+#: model:ir.model.fields,field_description:sskk_kitchen.field_sskk_order_line__price
+msgid "Price"
+msgstr ""
+
+#. module: sskk_kitchen
+#: model_terms:ir.ui.view,arch_db:sskk_kitchen.res_config_settings_view_form_sskk
+msgid "Pricing"
+msgstr ""
+
+#. module: sskk_kitchen
+#: model_terms:ir.ui.view,arch_db:sskk_kitchen.sskk_page
+msgid "Proceed ➔"
+msgstr ""
+
+#. module: sskk_kitchen
+#: model:ir.model.fields,field_description:sskk_kitchen.field_sskk_order_line__order_qty
+#: model_terms:ir.ui.view,arch_db:sskk_kitchen.sskk_page
+msgid "Qty"
+msgstr ""
+
+#. module: sskk_kitchen
+#: model:ir.model.fields,field_description:sskk_kitchen.field_sskk_order__rating
+msgid "Rating"
+msgstr ""
+
+#. module: sskk_kitchen
+#: model:ir.ui.menu,name:sskk_kitchen.sskk_menu_root
+#: model_terms:ir.ui.view,arch_db:sskk_kitchen.res_config_settings_view_form_sskk
+msgid "SSK Kitchen"
+msgstr ""
+
+#. module: sskk_kitchen
+#: model:ir.model,name:sskk_kitchen.model_sskk_order
+msgid "SSKK Customer Order"
+msgstr ""
+
+#. module: sskk_kitchen
+#: model:ir.model,name:sskk_kitchen.model_sskk_menu_item
+msgid "SSKK Menu Item"
+msgstr ""
+
+#. module: sskk_kitchen
+#: model:ir.model,name:sskk_kitchen.model_sskk_order_line
+msgid "SSKK Order Line"
+msgstr ""
+
+#. module: sskk_kitchen
+#: model_terms:ir.ui.view,arch_db:sskk_kitchen.sskk_page
+msgid "Scan QR Code to Make Payment. Amount Due: <b id=\"sskk-due\">₹0.00</b>"
+msgstr ""
+
+#. module: sskk_kitchen
+#: model_terms:ir.ui.view,arch_db:sskk_kitchen.sskk_page
+msgid "Search dishes…"
+msgstr ""
+
+#. module: sskk_kitchen
+#: model_terms:ir.ui.view,arch_db:sskk_kitchen.sskk_page
+msgid "Selected Item"
+msgstr ""
+
+#. module: sskk_kitchen
+#: model_terms:ir.ui.view,arch_db:sskk_kitchen.sskk_page
+msgid "Selected only"
+msgstr ""
+
+#. module: sskk_kitchen
+#: model:ir.model.fields,field_description:sskk_kitchen.field_sskk_menu_item__sequence
+msgid "Sequence"
+msgstr ""
+
+#. module: sskk_kitchen
+#: model:ir.actions.act_window,name:sskk_kitchen.sskk_action_settings
+#: model:ir.ui.menu,name:sskk_kitchen.sskk_menu_settings
+msgid "Settings"
+msgstr ""
+
+#. module: sskk_kitchen
+#: model:ir.model.fields,field_description:sskk_kitchen.field_sskk_menu_item__description
+msgid "Short Description"
+msgstr ""
+
+#. module: sskk_kitchen
+#: model_terms:ir.ui.view,arch_db:sskk_kitchen.sskk_menu_item_view_form
+msgid "Short line shown under the dish name"
+msgstr ""
+
+#. module: sskk_kitchen
+#: model:ir.model.fields,help:sskk_kitchen.field_res_config_settings__sskk_tagline
+msgid "Short line shown under the kitchen name on the ordering page."
+msgstr ""
+
+#. module: sskk_kitchen
+#: model:ir.model.fields,field_description:sskk_kitchen.field_sskk_menu_item__is_published
+msgid "Show on Website"
+msgstr ""
+
+#. module: sskk_kitchen
+#: model_terms:ir.ui.view,arch_db:sskk_kitchen.sskk_page
+msgid "Show password"
+msgstr ""
+
+#. module: sskk_kitchen
+#: model_terms:ir.ui.view,arch_db:sskk_kitchen.res_config_settings_view_form_sskk
+msgid "Shown in the page header and footer."
+msgstr ""
+
+#. module: sskk_kitchen
+#: model_terms:ir.ui.view,arch_db:sskk_kitchen.res_config_settings_view_form_sskk
+msgid "Shown in the page header."
+msgstr ""
+
+#. module: sskk_kitchen
+#: model:ir.model.fields,help:sskk_kitchen.field_res_config_settings__sskk_kitchen_name
+#: model_terms:ir.ui.view,arch_db:sskk_kitchen.res_config_settings_view_form_sskk
+msgid "Shown in the page header. Defaults to your company name."
+msgstr ""
+
+#. module: sskk_kitchen
+#: model:ir.model.fields,help:sskk_kitchen.field_sskk_menu_item__icon
+msgid "Shown on the website when no photo is uploaded, e.g. 🍛"
+msgstr ""
+
+#. module: sskk_kitchen
+#: model_terms:ir.ui.view,arch_db:sskk_kitchen.res_config_settings_view_form_sskk
+msgid "Shown under the kitchen name on the ordering page."
+msgstr ""
+
+#. module: sskk_kitchen
+#: model_terms:ir.ui.view,arch_db:sskk_kitchen.sskk_page
+msgid "Sign in to manage menu items and orders."
+msgstr ""
+
+#. module: sskk_kitchen
+#: model_terms:ir.ui.view,arch_db:sskk_kitchen.sskk_page
+msgid "Staff Login"
+msgstr ""
+
+#. module: sskk_kitchen
+#: model_terms:ir.ui.view,arch_db:sskk_kitchen.sskk_page
+msgid "Staff login"
+msgstr ""
+
+#. module: sskk_kitchen
+#: model_terms:ir.ui.view,arch_db:sskk_kitchen.sskk_page
+msgid "Staff login - click to sign in"
+msgstr ""
+
+#. module: sskk_kitchen
+#: model_terms:ir.ui.view,arch_db:sskk_kitchen.sskk_order_view_form
+msgid "Start Preparing"
+msgstr ""
+
+#. module: sskk_kitchen
+#: model:ir.model.fields,field_description:sskk_kitchen.field_sskk_order__sub_total
+msgid "Sub Total"
+msgstr ""
+
+#. module: sskk_kitchen
+#: model_terms:ir.ui.view,arch_db:sskk_kitchen.sskk_page
+msgid "Submit Feedback"
+msgstr ""
+
+#. module: sskk_kitchen
+#: model_terms:ir.ui.view,arch_db:sskk_kitchen.sskk_order_view_form
+msgid "Subtotal"
+msgstr ""
+
+#. module: sskk_kitchen
+#: model:ir.model.fields.selection,name:sskk_kitchen.selection__sskk_order__payment_status__success
+msgid "Success"
+msgstr ""
+
+#. module: sskk_kitchen
+#: model:ir.model.fields,field_description:sskk_kitchen.field_res_config_settings__sskk_tagline
+#: model_terms:ir.ui.view,arch_db:sskk_kitchen.res_config_settings_view_form_sskk
+msgid "Tagline"
+msgstr ""
+
+#. module: sskk_kitchen
+#: model_terms:ir.ui.view,arch_db:sskk_kitchen.sskk_page
+msgid "Taste the <em>tradition</em><br/>on your table"
+msgstr ""
+
+#. module: sskk_kitchen
+#: model:ir.model.fields,field_description:sskk_kitchen.field_sskk_order__tax_amount
+msgid "Tax (GST)"
+msgstr ""
+
+#. module: sskk_kitchen
+#: model:ir.model.fields,help:sskk_kitchen.field_res_config_settings__sskk_gst_rate
+msgid "Tax percentage added to the item subtotal."
+msgstr ""
+
+#. module: sskk_kitchen
+#: model_terms:ir.ui.view,arch_db:sskk_kitchen.sskk_page
+msgid "Toggle dark mode"
+msgstr ""
+
+#. module: sskk_kitchen
+#: model:ir.model.fields,field_description:sskk_kitchen.field_sskk_order_line__total
+#: model_terms:ir.ui.view,arch_db:sskk_kitchen.sskk_order_view_list
+msgid "Total"
+msgstr ""
+
+#. module: sskk_kitchen
+#: model:ir.model.fields,field_description:sskk_kitchen.field_sskk_order__grand_total
+msgid "Total Payable"
+msgstr ""
+
+#. module: sskk_kitchen
+#: model:ir.model.fields,field_description:sskk_kitchen.field_res_config_settings__sskk_upi_id
+#: model_terms:ir.ui.view,arch_db:sskk_kitchen.res_config_settings_view_form_sskk
+msgid "UPI ID"
+msgstr ""
+
+#. module: sskk_kitchen
+#: model_terms:ir.ui.view,arch_db:sskk_kitchen.res_config_settings_view_form_sskk
+msgid "UPI Payment"
+msgstr ""
+
+#. module: sskk_kitchen
+#: model_terms:ir.ui.view,arch_db:sskk_kitchen.sskk_page
+msgid "UPI payment QR code"
+msgstr ""
+
+#. module: sskk_kitchen
+#: model:ir.model.fields,field_description:sskk_kitchen.field_sskk_menu_item__price
+msgid "Unit Price (₹)"
+msgstr ""
+
+#. module: sskk_kitchen
+#: model_terms:ir.ui.view,arch_db:sskk_kitchen.sskk_page
+msgid "Use the full login page"
+msgstr ""
+
+#. module: sskk_kitchen
+#: model_terms:ir.ui.view,arch_db:sskk_kitchen.sskk_page
+msgid "View Bill ➔"
+msgstr ""
+
+#. module: sskk_kitchen
+#: model:ir.actions.act_url,name:sskk_kitchen.sskk_action_website
+#: model:ir.ui.menu,name:sskk_kitchen.sskk_menu_website
+msgid "View Website Menu"
+msgstr ""
+
+#. module: sskk_kitchen
+#: model_terms:ir.ui.view,arch_db:sskk_kitchen.sskk_menu_item_view_form
+msgid "View on Website"
+msgstr ""
+
+#. module: sskk_kitchen
+#: model_terms:ir.ui.view,arch_db:sskk_kitchen.sskk_menu_item_view_form
+msgid "Website"
+msgstr ""
+
+#. module: sskk_kitchen
+#: model:ir.model.fields,help:sskk_kitchen.field_sskk_menu_item__column
+msgid "Which of the two website menu columns the dish is shown in."
+msgstr ""
+
+#. module: sskk_kitchen
+#: model:ir.model.fields,help:sskk_kitchen.field_res_config_settings__sskk_upi_id
+msgid ""
+"Your UPI ID (VPA), e.g. mykitchen@okbank. Customers pay to this ID by "
+"scanning the QR code."
+msgstr ""
+
+#. module: sskk_kitchen
+#: model_terms:ir.ui.view,arch_db:sskk_kitchen.sskk_menu_item_view_form
+msgid "e.g. Chintapandu Pulihora"
+msgstr ""
+
+#. module: sskk_kitchen
+#: model_terms:ir.ui.view,arch_db:sskk_kitchen.sskk_page
+msgid "e.g. Ramesh Kumar"
+msgstr ""
+
+#. module: sskk_kitchen
+#: model_terms:ir.ui.view,arch_db:sskk_kitchen.res_config_settings_view_form_sskk
+msgid "mykitchen@okbank"
+msgstr ""
+
+#. module: sskk_kitchen
+#: model_terms:ir.ui.view,arch_db:sskk_kitchen.sskk_page
+msgid "⚙ Dashboard"
+msgstr ""
+
+#. module: sskk_kitchen
+#: model_terms:ir.ui.view,arch_db:sskk_kitchen.sskk_page
+msgid "✅ I Have Completed the Payment"
+msgstr ""
+
+#. module: sskk_kitchen
+#: model_terms:ir.ui.view,arch_db:sskk_kitchen.sskk_page
+msgid "✅ Your Order has been Delivered and Completed! Thank you."
+msgstr ""
+
+#. module: sskk_kitchen
+#: model_terms:ir.ui.view,arch_db:sskk_kitchen.sskk_page
+msgid "🔑 Login"
+msgstr ""
+
+#. module: sskk_kitchen
+#: model_terms:ir.ui.view,arch_db:sskk_kitchen.sskk_page
+msgid "🙏 Thank you for your feedback!"
+msgstr ""
+
+#. module: sskk_kitchen
+#: model_terms:ir.ui.view,arch_db:sskk_kitchen.sskk_page
+msgid "🛒 <b id=\"sskk-pill-count\">0</b> · <span id=\"sskk-pill-total\">₹0</span>"
+msgstr ""

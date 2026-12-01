@@ -1,0 +1,7 @@
+id,name,model_id:id,group_id:id,perm_read,perm_write,perm_create,perm_unlink
+access_sskk_menu_item_user,sskk.menu.item staff,model_sskk_menu_item,group_sskk_user,1,0,0,0
+access_sskk_menu_item_manager,sskk.menu.item manager,model_sskk_menu_item,group_sskk_manager,1,1,1,1
+access_sskk_order_user,sskk.order staff,model_sskk_order,group_sskk_user,1,1,1,0
+access_sskk_order_manager,sskk.order manager,model_sskk_order,group_sskk_manager,1,1,1,1
+access_sskk_order_line_user,sskk.order.line staff,model_sskk_order_line,group_sskk_user,1,1,1,0
+access_sskk_order_line_manager,sskk.order.line manager,model_sskk_order_line,group_sskk_manager,1,1,1,1

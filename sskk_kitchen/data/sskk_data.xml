@@ -1,0 +1,29 @@
+<?xml version="1.0" encoding="utf-8"?>
+<odoo noupdate="1">
+
+    <!-- Order sequence: SSKK-2026-0001 -->
+    <record id="seq_sskk_order" model="ir.sequence">
+        <field name="name">SSKK Order</field>
+        <field name="code">sskk.order</field>
+        <field name="prefix">SSKK-%(year)s-</field>
+        <field name="padding">4</field>
+        <field name="company_id" eval="False"/>
+    </record>
+
+    <!-- Menu item code sequence: ITEM_01, ITEM_02 ... -->
+    <record id="seq_sskk_item" model="ir.sequence">
+        <field name="name">SSKK Menu Item</field>
+        <field name="code">sskk.menu.item</field>
+        <field name="prefix">ITEM_</field>
+        <field name="padding">2</field>
+        <field name="company_id" eval="False"/>
+    </record>
+
+    <!-- Link in the website top menu -->
+    <record id="website_menu_sskk" model="website.menu">
+        <field name="name">Order Online</field>
+        <field name="url">/sskk-kitchen</field>
+        <field name="parent_id" ref="website.main_menu"/>
+        <field name="sequence">60</field>
+    </record>
+</odoo>

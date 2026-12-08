@@ -6,7 +6,7 @@
     'summary': 'Single-page food ordering website with minimum-quantity menu, GST, '
                'UPI QR payment, live order tracking and customer feedback',
     'author': 'Soujanya Regonda',
-    'maintainer': 'Soujanya Regonda',
+    'maintainer': ' Regonda Soujanya',
     'license': 'LGPL-3',
     'depends': ['website'],
     'data': [
